@@ -1,0 +1,69 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs and debug
+logs/
+*.log
+*.pid
+*.seed
+
+# Build / output
+dist/
+build/
+
+# Database files
+/server/db/*.db
+/server/db/*.sqlite
+server/db/game.db
+
+# Puppeteer / Chromium downloads
+**/node_modules/.local-chromium/
+**/node_modules/puppeteer/.local-chromium/
+
+# Screenshots / test artifacts
+/screenshots/
+/screenshots/*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temp files
+tmp/
+temp/
+
+# IDEs
+.idea/
+*.iml
+
+# OS generated
+desktop.ini
+
+# npm package lock (optional — keep if you want reproducible installs)
+# package-lock.json
+
+# Ignore secrets
+secrets.json
+
+# Misc
+.DS_Store
+*.orig
+
+# Keep package.json and source files tracked

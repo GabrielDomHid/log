@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Legends — Prototype</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__brand"><img src="assets/images/logo.svg" alt="logo"/> Legends Prototype</div>
+    <nav class="nav__legal"><a href="/agb.html">AGB</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero__bg"></div>
+    <div class="login-panel">
+      <h1>BETRETE DIE ARENA</h1>
+      <div id="auth-msg" class="muted"></div>
+
+      <form id="login-form">
+        <div class="input-group">
+          <input id="login-username" name="username" placeholder="Nombre de gladiador" required>
+        </div>
+        <div class="input-group">
+          <input id="login-password" name="password" type="password" placeholder="Contraseña" required>
+        </div>
+        <button class="btn btn--primary">ENTRAR</button>
+      </form>
+
+      <p class="muted">¿Nuevo? <a href="#" id="show-register">Registrar</a></p>
+
+      <form id="register-form" class="hidden">
+        <h3>Registro</h3>
+        <div class="input-group">
+          <input id="reg-username" name="username" placeholder="Nombre de gladiador" required>
+        </div>
+        <div class="input-group">
+          <input id="reg-password" name="password" type="password" placeholder="Contraseña" required>
+        </div>
+        <button class="btn">CREAR CUENTA</button>
+        <p class="muted"><a href="#" id="show-login">Volver al login</a></p>
+      </form>
+    </div>
+  </main>
+
+  <section class="screenshots" style="padding:24px;">
+    <h2 style="margin-top:0;color:#d1b46e">Screenshots</h2>
+    <div class="screenshots__list">
+      <img src="assets/images/screen1.svg" alt="s1" style="max-width:32%;margin-right:1%"/>
+      <img src="assets/images/screen2.svg" alt="s2" style="max-width:32%;margin-right:1%"/>
+      <img src="assets/images/screen3.svg" alt="s3" style="max-width:32%"/>
+    </div>
+  </section>
+
+  <section id="lobby" class="hidden">
+    <h2 style="display:none">Lobby</h2>
+    <div class="lobby-grid">
+      <aside id="profile-panel" class="profile-panel"></aside>
+      <div id="arena" class="arena-canvas">
+      <div class="hud" aria-hidden="true">
+        <div class="hud__slot">1</div>
+        <div class="hud__slot">2</div>
+        <div class="hud__slot">3</div>
+        <div class="hud__slot">4</div>
+        <div class="hud__slot">5</div>
+      </div>
+      <div class="hud__panel">
+        <div style="font-weight:600;color:#e6d9b8;margin-bottom:6px">Inventario</div>
+        <div class="inventory-grid">
+          <div class="shop-card">---</div>
+          <div class="shop-card">---</div>
+          <div class="shop-card">---</div>
+          <div class="shop-card">---</div>
+          <div class="shop-card">---</div>
+        </div>
+      </div>
+      <div class="matchmaking-panel" style="position:absolute;left:20px;top:20px;">
+        <div style="font-weight:600;color:#e6d9b8;margin-bottom:6px">Matchmaking</div>
+        <button id="join-match-btn" class="btn btn--primary">Unirse a matchmaking</button>
+        <div id="match-status" style="margin-top:8px;color:#dcd3b8"></div>
+      </div>
+    </div>
+      <aside class="shop-column">
+        <div style="font-weight:600;color:#e6d9b8;margin-bottom:6px">Tienda rápida</div>
+        <div class="inventory-grid" style="margin-top:8px"></div>
+        <div style="margin-top:12px;font-weight:600;color:#e6d9b8;margin-bottom:6px">Misiones</div>
+        <div id="missions-list" style="color:#d3c6a0"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="match-screen" class="hidden">
+    <div class="match-header">
+      <div class="match-info">
+        <div id="match-id" style="font-weight:700;color:#e6d9b8"></div>
+        <div id="match-players" style="color:#d3c6a0;margin-top:6px"></div>
+      </div>
+      <div id="match-countdown" style="font-size:20px;color:#e6d9b8;font-weight:700"></div>
+      <button id="leave-match" class="btn btn--ghost">Salir</button>
+    </div>
+    <div id="match-arena" class="arena-canvas" style="height:75vh"></div>
+    <div id="match-log" style="padding:12px;color:#cfc6b0;max-height:120px;overflow:auto;background:rgba(0,0,0,0.4)"></div>
+  </section>
+
+  <script src="https://unpkg.com/three@0.152.2/build/three.min.js"></script>
+  <script src="https://threejs.org/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="assets/js/arena_game.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

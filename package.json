@@ -1,0 +1,21 @@
+{
+  "name": "legends-prototype",
+  "version": "0.1.0",
+  "description": "Prototype scaffold for Legends-like web game",
+  "main": "server/ws/ws_server.js",
+  "scripts": {
+    "start:ws": "node server/ws/ws_server.js",
+    "start:api": "node server/api/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.3.1",
+    "helmet": "^8.1.0",
+    "node-fetch": "^2.7.0",
+    "puppeteer": "^24.39.1",
+    "sqlite3": "^6.0.1",
+    "ws": "^8.13.0"
+  }
+}
